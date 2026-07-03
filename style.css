@@ -1,0 +1,114 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#060818;
+    color:white;
+}
+
+.hero{
+    min-height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.7)),
+    url('cyborg\ background.jpeg');
+    background-size:cover;
+    background-position:center;
+    padding:30px;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav h2{
+    color:  #f20abc;
+    font-size:32px;
+    text-shadow:0 0 15px  #f20abc;
+}
+
+nav button{
+    padding:10px 22px;
+    border:none;
+    border-radius:25px;
+    background:  #f20abc;
+    color:black;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.content{
+    text-align:center;
+    margin-top:150px;
+}
+
+.content h1{
+    font-size:60px;
+    color: #f20abc;
+    text-shadow:0 0 25px  #f20abc;
+}
+
+.log{
+    background: #f20abc;
+    color:black;
+    transition:.4s;
+
+}
+
+.hero .log:hover{
+    transform:scale(1.1);
+    box-shadow:0 0 20px #f20abc;
+}
+.content p{
+    margin:20px auto;
+    width:70%;
+    font-size:20px;
+    color:#ddd;
+}
+
+.buttons{
+    margin-top:30px;
+}
+
+.buttons button{
+    padding:14px 30px;
+    margin:10px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:18px;
+    transition:.4s;
+}
+
+.btn1{
+    background: #f20abc;
+    color:black;
+}
+
+.btn2{
+    background:transparent;
+    color: #f20abc;
+    border:2px solid  #f20abc;
+}
+
+.buttons button:hover{
+    transform:scale(1.1);
+    box-shadow:0 0 20px #f20abc;
+}
+
+@media(max-width:768px){
+
+.content h1{
+    font-size:40px;
+}
+
+.content p{
+    width:90%;
+    font-size:17px;
+}
+}
